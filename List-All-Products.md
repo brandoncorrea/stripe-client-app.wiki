@@ -16,7 +16,7 @@ curl https://api.stripe.com/v1/products \
 {
   "active": false,
   "created": {
-    "gt": null,
+    "gt": 1621119486,
     "gte": null,
     "lt": null,
     "lte": null
